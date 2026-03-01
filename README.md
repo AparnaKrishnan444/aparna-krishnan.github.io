@@ -2,7 +2,7 @@
 
 Personal portfolio website showcasing my experience, skills, and work as a Front-End Developer.
 
-🔗 **Live Website:** https://aparna-krishnan.github.io
+🔗 **Live Website:** https://aparnakrishnan444.github.io/aparna-krishnan.github.io/
 
 ---
 
